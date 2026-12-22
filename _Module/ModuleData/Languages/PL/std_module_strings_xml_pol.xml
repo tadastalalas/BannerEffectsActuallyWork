@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Polski" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="Efekty sztandarów naprawdę działają" />
+		<string id="BEAW_c1fLyK8" text="Ustawienia techniczne" />
+		<string id="BEAW_4XVoP4X" text="Rejestrowanie dla debugowania" />
+		<string id="BEAW_gTqxhFh" text="Rejestrowanie dla debugowania. [Domyślnie: wyłączone]" />
+		<string id="BEAW_Uo8ExEH" text="Sztandary w bitwie" />
+		<string id="BEAW_kMKHJP6" text="Formacje AI noszą sztandary swoich lordów" />
+		<string id="BEAW_9N0NubR" text="Formacja AI bez sztandaru wznosi sztandar lorda, który ma w niej najwięcej żołnierzy. Niesie go jeden z jego własnych żołnierzy. Każdy lord ma jeden sztandar. Twoje własne formacje zachowują kapitanów, których przydzielisz. [Domyślnie: włączone]" />
+		<string id="BEAW_ARzdlZ5" text="Posiłki przynoszą nowe sztandary" />
+		<string id="BEAW_nz0TepX" text="Gdy formacja straci sztandar, żołnierz z posiłków przynosi nowy od swojego lorda, o ile ten lord wciąż walczy. Działa dla obu stron. [Domyślnie: włączone]" />
+		<string id="BEAW_CNI43gT" text="Podnoś upadłe sztandary w promieniu" />
+		<string id="BEAW_1jKG2FO" text="Gdy chorąży padnie, najbliższy żołnierz tej samej formacji w tej odległości podnosi sztandar, chyba że właśnie walczy. W zwarciu podnoszą go też ludzie tuż obok i przejeżdżający jeźdźcy. Jeśli z tej formacji nikt nie został, sztandar przejmuje inna formacja, która go nie ma. Działa dla obu stron. 0: tylko jak w podstawowej grze, gdzie zdarza się to rzadko. [Domyślnie: 30 m]" />
+		<string id="BEAW_1m0x7FE" text="Obrysy i opisy sztandarów" />
+		<string id="BEAW_YTifAgP" text="Obrysuj sztandary" />
+		<string id="BEAW_aFdcGqU" text="Obrysowuje każdy sztandar na polu bitwy. Zielony pomaga twojej stronie, czerwony wrogowi, szary nie działa. Klawisz to klawisz gry do pokazywania wskaźników (lewy Alt, jeśli go nie zmieniono). [Domyślnie: gdy klawisz jest przytrzymany]" />
+		<string id="BEAW_UNBnWoH" text="Gdy klawisz wskaźników jest przytrzymany" />
+		<string id="BEAW_1UUV3LU" text="Zawsze" />
+		<string id="BEAW_1Ve58kV" text="Nigdy" />
+		<string id="BEAW_Rvwjk5H" text="Pokaż tekst nad sztandarami" />
+		<string id="BEAW_Vo0InAL" text="Pokazuje premię, formację i lorda nad każdym obrysowanym sztandarem oraz powód, gdy sztandar nie działa. [Domyślnie: włączone]" />
+		<string id="BEAW_rj9JCX4" text="Pokazuj sztandary w promieniu" />
+		<string id="BEAW_THA11u6" text="Sztandary dalej od kamery niż ta odległość nie są obrysowywane. Tekst nad nimi pojawia się stopniowo i osiąga pełny rozmiar w połowie tej odległości. [Domyślnie: 100 m]" />
+		<string id="BEAW_TcrmjXj" text="Nie działa: leży na ziemi" />
+		<string id="BEAW_iKDQ5ol" text="Nie działa: formacja ma już sztandar" />
+	</strings>
+</base>

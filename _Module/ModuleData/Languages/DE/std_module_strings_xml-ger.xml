@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Deutsch" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="Bannereffekte funktionieren wirklich" />
+		<string id="BEAW_c1fLyK8" text="Technische Einstellungen" />
+		<string id="BEAW_4XVoP4X" text="Protokollierung für Debugging" />
+		<string id="BEAW_gTqxhFh" text="Protokollierung für Debugging. [Standard: deaktiviert]" />
+		<string id="BEAW_Uo8ExEH" text="Banner in der Schlacht" />
+		<string id="BEAW_kMKHJP6" text="KI-Formationen tragen die Banner ihrer Lords" />
+		<string id="BEAW_9N0NubR" text="Eine KI-Formation ohne Banner hisst das Banner des Lords, der die meisten Soldaten in ihr hat. Einer seiner eigenen Soldaten trägt es. Jeder Lord hat ein Banner. Deine eigenen Formationen behalten die Hauptleute, die du zuweist. [Standard: aktiviert]" />
+		<string id="BEAW_ARzdlZ5" text="Verstärkungen bringen neue Banner" />
+		<string id="BEAW_nz0TepX" text="Wenn eine Formation ihr Banner verloren hat, bringt ein Soldat der Verstärkung ein neues von seinem Lord mit, solange dieser Lord noch kämpft. Gilt für beide Seiten. [Standard: aktiviert]" />
+		<string id="BEAW_CNI43gT" text="Gefallene Banner aufheben innerhalb von" />
+		<string id="BEAW_1jKG2FO" text="Wenn ein Bannerträger fällt, hebt der nächste Soldat derselben Formation innerhalb dieser Entfernung das Banner auf, sofern er nicht gerade kämpft. Im Nahkampf greifen auch Männer direkt daneben und vorbeireitende Reiter zu. Ist von dieser Formation niemand mehr übrig, übernimmt es eine andere Formation ohne Banner. Gilt für beide Seiten. 0: nur wie im Grundspiel, wo es selten passiert. [Standard: 30 m]" />
+		<string id="BEAW_1m0x7FE" text="Bannerumrisse und Texte" />
+		<string id="BEAW_YTifAgP" text="Banner umranden" />
+		<string id="BEAW_aFdcGqU" text="Umrandet jedes Banner auf dem Schlachtfeld. Grün hilft deiner Seite, Rot hilft dem Feind, Grau wirkt nicht. Die Taste ist die spieleigene Taste zum Anzeigen von Indikatoren (linke Alt-Taste, sofern du sie nicht geändert hast). [Standard: solange die Taste gedrückt ist]" />
+		<string id="BEAW_UNBnWoH" text="Solange die Indikatortaste gedrückt ist" />
+		<string id="BEAW_1UUV3LU" text="Immer" />
+		<string id="BEAW_1Ve58kV" text="Nie" />
+		<string id="BEAW_Rvwjk5H" text="Text über Bannern anzeigen" />
+		<string id="BEAW_Vo0InAL" text="Zeigt über jedem umrandeten Banner den Bonus, die Formation und den Lord sowie den Grund, wenn das Banner nicht wirkt. [Standard: aktiviert]" />
+		<string id="BEAW_rj9JCX4" text="Banner anzeigen innerhalb von" />
+		<string id="BEAW_THA11u6" text="Banner, die weiter von der Kamera entfernt sind, werden nicht umrandet. Der Text darüber wird allmählich sichtbar und erreicht bei der Hälfte dieser Entfernung seine volle Größe. [Standard: 100 m]" />
+		<string id="BEAW_TcrmjXj" text="Wirkt nicht: liegt am Boden" />
+		<string id="BEAW_iKDQ5ol" text="Wirkt nicht: die Formation hat bereits ein Banner" />
+	</strings>
+</base>

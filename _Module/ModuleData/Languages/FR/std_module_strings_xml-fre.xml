@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Français" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="Les effets des bannières fonctionnent vraiment" />
+		<string id="BEAW_c1fLyK8" text="Paramètres techniques" />
+		<string id="BEAW_4XVoP4X" text="Journalisation pour le débogage" />
+		<string id="BEAW_gTqxhFh" text="Journalisation pour le débogage. [Par défaut : désactivé]" />
+		<string id="BEAW_Uo8ExEH" text="Bannières au combat" />
+		<string id="BEAW_kMKHJP6" text="Les formations IA portent les bannières de leurs seigneurs" />
+		<string id="BEAW_9N0NubR" text="Une formation IA sans bannière lève celle du seigneur qui y compte le plus de soldats. L'un de ses propres soldats la porte. Chaque seigneur a une seule bannière. Vos propres formations gardent les capitaines que vous leur attribuez. [Par défaut : activé]" />
+		<string id="BEAW_ARzdlZ5" text="Les renforts apportent de nouvelles bannières" />
+		<string id="BEAW_nz0TepX" text="Quand une formation a perdu sa bannière, un soldat des renforts en apporte une nouvelle de son seigneur, tant que ce seigneur combat encore. Vaut pour les deux camps. [Par défaut : activé]" />
+		<string id="BEAW_CNI43gT" text="Ramasser les bannières tombées à moins de" />
+		<string id="BEAW_1jKG2FO" text="Quand un porte-bannière tombe, le soldat le plus proche de la même formation dans cette distance ramasse la bannière, sauf s'il est en train de combattre. Dans la mêlée, les hommes juste à côté et les cavaliers de passage la ramassent aussi. S'il ne reste personne de cette formation, une autre formation sans bannière la récupère. Vaut pour les deux camps. 0 : seulement comme dans le jeu de base, où cela arrive rarement. [Par défaut : 30 m]" />
+		<string id="BEAW_1m0x7FE" text="Contours et textes des bannières" />
+		<string id="BEAW_YTifAgP" text="Entourer les bannières" />
+		<string id="BEAW_aFdcGqU" text="Entoure chaque bannière sur le champ de bataille. Vert : aide votre camp, rouge : aide l'ennemi, gris : sans effet. La touche est celle du jeu pour afficher les indicateurs (Alt gauche, sauf si vous l'avez changée). [Par défaut : tant que la touche est maintenue]" />
+		<string id="BEAW_UNBnWoH" text="Tant que la touche des indicateurs est maintenue" />
+		<string id="BEAW_1UUV3LU" text="Toujours" />
+		<string id="BEAW_1Ve58kV" text="Jamais" />
+		<string id="BEAW_Rvwjk5H" text="Afficher un texte au-dessus des bannières" />
+		<string id="BEAW_Vo0InAL" text="Affiche le bonus, la formation et le seigneur au-dessus de chaque bannière entourée, ainsi que la raison quand la bannière est sans effet. [Par défaut : activé]" />
+		<string id="BEAW_rj9JCX4" text="Afficher les bannières à moins de" />
+		<string id="BEAW_THA11u6" text="Les bannières plus éloignées de la caméra ne sont pas entourées. Le texte au-dessus apparaît progressivement et atteint sa taille maximale à la moitié de cette distance. [Par défaut : 100 m]" />
+		<string id="BEAW_TcrmjXj" text="Sans effet : tombée au sol" />
+		<string id="BEAW_iKDQ5ol" text="Sans effet : la formation a déjà une bannière" />
+	</strings>
+</base>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="日本語" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="軍旗の効果が本当に機能する" />
+		<string id="BEAW_c1fLyK8" text="技術的な設定" />
+		<string id="BEAW_4XVoP4X" text="デバッグ用のログ記録" />
+		<string id="BEAW_gTqxhFh" text="デバッグ用のログ記録。[デフォルト: 無効]" />
+		<string id="BEAW_Uo8ExEH" text="戦闘中の軍旗" />
+		<string id="BEAW_kMKHJP6" text="AIの隊列が領主の軍旗を掲げる" />
+		<string id="BEAW_9N0NubR" text="軍旗のないAIの隊列は、その中に最も多くの兵を持つ領主の軍旗を掲げます。その領主自身の兵が旗を運びます。軍旗は領主一人につき一本です。あなたの隊列は、あなたが任命した隊長のままです。[デフォルト: 有効]" />
+		<string id="BEAW_ARzdlZ5" text="援軍が新しい軍旗を運んでくる" />
+		<string id="BEAW_nz0TepX" text="隊列が軍旗を失うと、その領主がまだ戦っている限り、援軍の兵が自分の領主の新しい軍旗を運んできます。両軍に適用されます。[デフォルト: 有効]" />
+		<string id="BEAW_CNI43gT" text="倒れた軍旗を拾う距離" />
+		<string id="BEAW_1jKG2FO" text="旗手が倒れると、この距離内にいる同じ隊列の最も近い兵が、戦闘中でなければ軍旗を拾います。乱戦の中では、すぐそばにいる兵や通りかかった騎兵も拾います。その隊列に誰も残っていない場合は、軍旗のない別の隊列が引き継ぎます。両軍に適用されます。0: 元のゲームと同じで、めったに起こりません。[デフォルト: 30 m]" />
+		<string id="BEAW_1m0x7FE" text="軍旗の輪郭と文字" />
+		<string id="BEAW_YTifAgP" text="軍旗の輪郭を表示" />
+		<string id="BEAW_aFdcGqU" text="戦場のすべての軍旗に輪郭を表示します。緑は味方に有利、赤は敵に有利、灰色は効果なしです。キーはゲーム本体のインジケーター表示キーです（変更していなければ左Alt）。[デフォルト: キーを押している間]" />
+		<string id="BEAW_UNBnWoH" text="インジケーター表示キーを押している間" />
+		<string id="BEAW_1UUV3LU" text="常に" />
+		<string id="BEAW_1Ve58kV" text="表示しない" />
+		<string id="BEAW_Rvwjk5H" text="軍旗の上に文字を表示" />
+		<string id="BEAW_Vo0InAL" text="輪郭を表示した軍旗の上に、ボーナス、隊列、領主を表示し、効果がない場合はその理由も表示します。[デフォルト: 有効]" />
+		<string id="BEAW_rj9JCX4" text="軍旗を表示する距離" />
+		<string id="BEAW_THA11u6" text="カメラからこの距離より遠い軍旗には輪郭を表示しません。軍旗の上の文字は徐々に現れ、この距離の半分で最大の大きさになります。[デフォルト: 100 m]" />
+		<string id="BEAW_TcrmjXj" text="効果なし: 地面に落ちている" />
+		<string id="BEAW_iKDQ5ol" text="効果なし: 隊列にはすでに軍旗がある" />
+	</strings>
+</base>

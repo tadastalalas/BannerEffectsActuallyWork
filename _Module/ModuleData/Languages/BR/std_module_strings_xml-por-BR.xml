@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Português (BR)" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="Efeitos dos Estandartes Realmente Funcionam" />
+		<string id="BEAW_c1fLyK8" text="Configurações técnicas" />
+		<string id="BEAW_4XVoP4X" text="Registro para depuração" />
+		<string id="BEAW_gTqxhFh" text="Registro para depuração. [Padrão: desativado]" />
+		<string id="BEAW_Uo8ExEH" text="Estandartes na batalha" />
+		<string id="BEAW_kMKHJP6" text="Formações da IA carregam os estandartes de seus lordes" />
+		<string id="BEAW_9N0NubR" text="Uma formação da IA sem estandarte ergue o estandarte do lorde que tem mais soldados nela. Um dos próprios soldados dele o carrega. Cada lorde tem um estandarte. Suas próprias formações mantêm os capitães que você designa. [Padrão: ativado]" />
+		<string id="BEAW_ARzdlZ5" text="Reforços trazem novos estandartes" />
+		<string id="BEAW_nz0TepX" text="Quando uma formação perde seu estandarte, um soldado dos reforços traz um novo de seu lorde, desde que esse lorde ainda esteja lutando. Funciona para os dois lados. [Padrão: ativado]" />
+		<string id="BEAW_CNI43gT" text="Recolher estandartes caídos a até" />
+		<string id="BEAW_1jKG2FO" text="Quando um porta-estandarte cai, o soldado mais próximo da mesma formação dentro desta distância recolhe o estandarte, a menos que esteja lutando. Em combate corpo a corpo, homens bem ao lado dele e cavaleiros que passam também o recolhem. Se não restar ninguém dessa formação, outra formação sem estandarte o recolhe. Funciona para os dois lados. 0: apenas como no jogo base, onde isso raramente acontece. [Padrão: 30 m]" />
+		<string id="BEAW_1m0x7FE" text="Contornos e textos dos estandartes" />
+		<string id="BEAW_YTifAgP" text="Contornar estandartes" />
+		<string id="BEAW_aFdcGqU" text="Contorna todos os estandartes no campo de batalha. Verde ajuda o seu lado, vermelho ajuda o inimigo, cinza não está funcionando. A tecla é a do próprio jogo para mostrar indicadores (Alt esquerdo, a menos que você a tenha alterado). [Padrão: enquanto a tecla é pressionada]" />
+		<string id="BEAW_UNBnWoH" text="Enquanto a tecla de indicadores é pressionada" />
+		<string id="BEAW_1UUV3LU" text="Sempre" />
+		<string id="BEAW_1Ve58kV" text="Nunca" />
+		<string id="BEAW_Rvwjk5H" text="Mostrar texto acima dos estandartes" />
+		<string id="BEAW_Vo0InAL" text="Mostra o bônus, a formação e o lorde acima de cada estandarte contornado, e o motivo quando o estandarte não está funcionando. [Padrão: ativado]" />
+		<string id="BEAW_rj9JCX4" text="Mostrar estandartes a até" />
+		<string id="BEAW_THA11u6" text="Estandartes mais distantes da câmera do que isto não são contornados. O texto acima deles surge aos poucos e atinge o tamanho máximo na metade desta distância. [Padrão: 100 m]" />
+		<string id="BEAW_TcrmjXj" text="Não funciona: caído no chão" />
+		<string id="BEAW_iKDQ5ol" text="Não funciona: a formação já tem um estandarte" />
+	</strings>
+</base>

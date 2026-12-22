@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Türkçe" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="Sancak Etkileri Gerçekten Çalışıyor" />
+		<string id="BEAW_c1fLyK8" text="Teknik Ayarlar" />
+		<string id="BEAW_4XVoP4X" text="Hata ayıklama için günlük kaydı" />
+		<string id="BEAW_gTqxhFh" text="Hata ayıklama için günlük kaydı. [Varsayılan: devre dışı]" />
+		<string id="BEAW_Uo8ExEH" text="Savaşta Sancaklar" />
+		<string id="BEAW_kMKHJP6" text="YZ birlikleri lordlarının sancaklarını taşır" />
+		<string id="BEAW_9N0NubR" text="Sancağı olmayan bir YZ birliği, içinde en çok askeri bulunan lordun sancağını kaldırır. Sancağı o lordun kendi askerlerinden biri taşır. Her lordun bir sancağı vardır. Kendi birliklerin, atadığın kaptanlarla kalır. [Varsayılan: etkin]" />
+		<string id="BEAW_ARzdlZ5" text="Takviyeler yeni sancak getirir" />
+		<string id="BEAW_nz0TepX" text="Bir birlik sancağını kaybettiğinde, lordu hâlâ savaşıyorsa takviyeden bir asker kendi lordunun yeni sancağını getirir. Her iki taraf için de geçerlidir. [Varsayılan: etkin]" />
+		<string id="BEAW_CNI43gT" text="Düşen sancakları alma mesafesi" />
+		<string id="BEAW_1jKG2FO" text="Bir sancaktar düştüğünde, aynı birlikten bu mesafedeki en yakın asker, savaşmıyorsa sancağı yerden alır. Göğüs göğüse çarpışmada hemen yanındaki askerler ve yanından geçen atlılar da alır. O birlikten kimse kalmadıysa, sancağı olmayan başka bir birlik sancağı alır. Her iki taraf için de geçerlidir. 0: yalnızca temel oyundaki gibi, ki bu nadiren olur. [Varsayılan: 30 m]" />
+		<string id="BEAW_1m0x7FE" text="Sancak çerçeveleri ve yazıları" />
+		<string id="BEAW_YTifAgP" text="Sancakları çerçevele" />
+		<string id="BEAW_aFdcGqU" text="Savaş alanındaki her sancağı çerçeveler. Yeşil senin tarafına, kırmızı düşmana yardım eder, gri çalışmıyor demektir. Tuş, oyunun göstergeleri gösterme tuşudur (değiştirmediysen sol Alt). [Varsayılan: tuş basılıyken]" />
+		<string id="BEAW_UNBnWoH" text="Gösterge tuşu basılıyken" />
+		<string id="BEAW_1UUV3LU" text="Her zaman" />
+		<string id="BEAW_1Ve58kV" text="Asla" />
+		<string id="BEAW_Rvwjk5H" text="Sancakların üstünde yazı göster" />
+		<string id="BEAW_Vo0InAL" text="Çerçevelenen her sancağın üstünde bonusu, birliği ve lordu, sancak çalışmıyorsa nedenini gösterir. [Varsayılan: etkin]" />
+		<string id="BEAW_rj9JCX4" text="Sancakları gösterme mesafesi" />
+		<string id="BEAW_THA11u6" text="Kameraya bundan daha uzak olan sancaklar çerçevelenmez. Üstlerindeki yazı yavaş yavaş belirir ve bu mesafenin yarısında tam boyutuna ulaşır. [Varsayılan: 100 m]" />
+		<string id="BEAW_TcrmjXj" text="Çalışmıyor: yerde duruyor" />
+		<string id="BEAW_iKDQ5ol" text="Çalışmıyor: birliğin zaten bir sancağı var" />
+	</strings>
+</base>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="한국어" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="깃발 효과가 실제로 작동합니다" />
+		<string id="BEAW_c1fLyK8" text="기술 설정" />
+		<string id="BEAW_4XVoP4X" text="디버깅을 위한 로깅" />
+		<string id="BEAW_gTqxhFh" text="디버깅을 위한 로깅. [기본값: 비활성화]" />
+		<string id="BEAW_Uo8ExEH" text="전투 중 깃발" />
+		<string id="BEAW_kMKHJP6" text="AI 대형이 영주의 깃발을 듭니다" />
+		<string id="BEAW_9N0NubR" text="깃발이 없는 AI 대형은 그 안에 병사가 가장 많은 영주의 깃발을 듭니다. 그 영주의 병사 한 명이 깃발을 듭니다. 영주마다 깃발은 하나뿐입니다. 플레이어의 대형은 직접 지정한 대장을 유지합니다. [기본값: 활성화]" />
+		<string id="BEAW_ARzdlZ5" text="증원군이 새 깃발을 가져옵니다" />
+		<string id="BEAW_nz0TepX" text="대형이 깃발을 잃으면, 해당 영주가 아직 싸우고 있는 한 증원군 병사가 자기 영주의 새 깃발을 가져옵니다. 양쪽 모두에 적용됩니다. [기본값: 활성화]" />
+		<string id="BEAW_CNI43gT" text="쓰러진 깃발을 줍는 거리" />
+		<string id="BEAW_1jKG2FO" text="기수가 쓰러지면 같은 대형에서 이 거리 안에 있는 가장 가까운 병사가 싸우는 중이 아닐 때 깃발을 줍습니다. 난전 중에는 바로 옆에 있는 병사와 지나가던 기병도 줍습니다. 그 대형에 아무도 남지 않았으면 깃발이 없는 다른 대형이 이어받습니다. 양쪽 모두에 적용됩니다. 0: 기본 게임과 같으며, 거의 일어나지 않습니다. [기본값: 30 m]" />
+		<string id="BEAW_1m0x7FE" text="깃발 윤곽선과 글자" />
+		<string id="BEAW_YTifAgP" text="깃발 윤곽선 표시" />
+		<string id="BEAW_aFdcGqU" text="전장의 모든 깃발에 윤곽선을 표시합니다. 초록색은 아군에게, 빨간색은 적에게 도움이 되며, 회색은 작동하지 않습니다. 키는 게임의 표시기 보기 키입니다(변경하지 않았다면 왼쪽 Alt). [기본값: 키를 누르고 있는 동안]" />
+		<string id="BEAW_UNBnWoH" text="표시기 키를 누르고 있는 동안" />
+		<string id="BEAW_1UUV3LU" text="항상" />
+		<string id="BEAW_1Ve58kV" text="안 함" />
+		<string id="BEAW_Rvwjk5H" text="깃발 위에 글자 표시" />
+		<string id="BEAW_Vo0InAL" text="윤곽선이 있는 모든 깃발 위에 보너스, 대형, 영주를 표시하고, 깃발이 작동하지 않으면 그 이유도 표시합니다. [기본값: 활성화]" />
+		<string id="BEAW_rj9JCX4" text="깃발 표시 거리" />
+		<string id="BEAW_THA11u6" text="카메라에서 이보다 멀리 있는 깃발에는 윤곽선을 표시하지 않습니다. 깃발 위의 글자는 서서히 나타나며 이 거리의 절반에서 최대 크기가 됩니다. [기본값: 100 m]" />
+		<string id="BEAW_TcrmjXj" text="작동 안 함: 땅에 떨어져 있음" />
+		<string id="BEAW_iKDQ5ol" text="작동 안 함: 대형에 이미 깃발이 있음" />
+	</strings>
+</base>
