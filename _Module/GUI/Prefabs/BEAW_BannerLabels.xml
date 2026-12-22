@@ -1,0 +1,22 @@
+<Prefab>
+    <Window>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" IsVisible="@IsEnabled" DoNotAcceptEvents="true" DoNotPassEventsToChildren="true">
+            <Children>
+                <Widget Id="BannerLabelList" DataSource="{Labels}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotAcceptEvents="true">
+                    <ItemTemplate>
+                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" ScaledSuggestedWidth="640" ScaledSuggestedHeight="120"
+                                HorizontalAlignment="Left" VerticalAlignment="Top"
+                                ScaledPositionXOffset="@ScreenPositionX" ScaledPositionYOffset="@ScreenPositionY"
+                                IsVisible="@IsVisible" DoNotAcceptEvents="true">
+                            <Children>
+                                <TextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent"
+                                            Brush="BEAW.BannerLabel.Text" Brush.TextHorizontalAlignment="Center" Brush.TextVerticalAlignment="Bottom"
+                                            Brush.FontColor="@Color" Brush.GlobalAlphaFactor="@Alpha" Text="@Text" />
+                            </Children>
+                        </Widget>
+                    </ItemTemplate>
+                </Widget>
+            </Children>
+        </Widget>
+    </Window>
+</Prefab>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Banner Effects Actually Work - configuration.
+
+  This file is ONLY used when Mod Configuration Menu (MCM) is NOT installed.
+  With MCM installed, use: Options -> Mod Options -> Banner Effects Actually Work.
+
+  AiFormationsCarryBanners
+    true  - an AI formation without a banner raises the banner of the lord who has the most soldiers in it.
+    false - as in the base game.
+
+  ReinforcementsBringBanners
+    true  - when a formation has lost its banner, a reinforcement soldier brings a new one from his lord. Both sides.
+    false - as in the base game.
+
+  PickUpDistance
+    When a banner bearer falls, the nearest free soldier of the same formation within this many metres picks the banner up.
+    In a melee, men right next to it and riders passing by take it too.
+    If nobody of that formation is left, another formation without a banner takes it.
+    Whole number, allowed range: 0 - 100. 0 = as in the base game. Default: 30.
+
+  ShowBanners
+    WhileKeyHeld - banners are outlined while the game's key for showing indicators is held (Left Alt by default).
+    Always       - banners are always outlined.
+    Never        - banners are never outlined.
+
+  ShowBannerTexts
+    true  - the bonus, the formation and the lord are shown above every outlined banner.
+    false - outlines only.
+
+  ShowBannersDistance
+    Banners further than this many metres from the camera are not outlined.
+    The text above them fades in and reaches its full size at half this distance.
+    Whole number, allowed range: 20 - 1000. Default: 100.
+
+  LoggingEnabled
+    true  - writes debug lines to Modules\BannerEffectsActuallyWork\logs\ (English only).
+    false - only problems are written there. Default: false.
+
+  If this file is missing or broken, the mod recreates it with the default settings.
+-->
+<ModConfiguration>
+  <BannersInBattle>
+    <AiFormationsCarryBanners>true</AiFormationsCarryBanners>
+    <ReinforcementsBringBanners>true</ReinforcementsBringBanners>
+    <PickUpDistance>30</PickUpDistance>
+  </BannersInBattle>
+  <BannerMarkers>
+    <ShowBanners>WhileKeyHeld</ShowBanners>
+    <ShowBannerTexts>true</ShowBannerTexts>
+    <ShowBannersDistance>100</ShowBannersDistance>
+  </BannerMarkers>
+  <TechnicalSettings>
+    <LoggingEnabled>false</LoggingEnabled>
+  </TechnicalSettings>
+</ModConfiguration>

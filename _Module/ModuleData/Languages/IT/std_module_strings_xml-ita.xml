@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Italiano" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="Gli effetti degli stendardi funzionano davvero" />
+		<string id="BEAW_c1fLyK8" text="Impostazioni tecniche" />
+		<string id="BEAW_4XVoP4X" text="Registrazione per il debug" />
+		<string id="BEAW_gTqxhFh" text="Registrazione per il debug. [Predefinito: disabilitato]" />
+		<string id="BEAW_Uo8ExEH" text="Stendardi in battaglia" />
+		<string id="BEAW_kMKHJP6" text="Le formazioni IA portano gli stendardi dei loro signori" />
+		<string id="BEAW_9N0NubR" text="Una formazione IA senza stendardo innalza quello del signore che vi ha più soldati. Lo porta uno dei suoi stessi soldati. Ogni signore ha un solo stendardo. Le tue formazioni mantengono i capitani che assegni. [Predefinito: abilitato]" />
+		<string id="BEAW_ARzdlZ5" text="I rinforzi portano nuovi stendardi" />
+		<string id="BEAW_nz0TepX" text="Quando una formazione ha perso il suo stendardo, un soldato dei rinforzi ne porta uno nuovo del suo signore, finché quel signore combatte ancora. Vale per entrambe le parti. [Predefinito: abilitato]" />
+		<string id="BEAW_CNI43gT" text="Raccogli gli stendardi caduti entro" />
+		<string id="BEAW_1jKG2FO" text="Quando un portastendardo cade, il soldato più vicino della stessa formazione entro questa distanza raccoglie lo stendardo, a meno che non stia combattendo. Nella mischia lo raccolgono anche gli uomini proprio accanto e i cavalieri di passaggio. Se di quella formazione non resta nessuno, lo prende un'altra formazione senza stendardo. Vale per entrambe le parti. 0: solo come nel gioco base, dove accade di rado. [Predefinito: 30 m]" />
+		<string id="BEAW_1m0x7FE" text="Contorni e testi degli stendardi" />
+		<string id="BEAW_YTifAgP" text="Contorna gli stendardi" />
+		<string id="BEAW_aFdcGqU" text="Contorna ogni stendardo sul campo di battaglia. Verde aiuta la tua parte, rosso aiuta il nemico, grigio non funziona. Il tasto è quello del gioco per mostrare gli indicatori (Alt sinistro, se non l'hai cambiato). [Predefinito: mentre il tasto è premuto]" />
+		<string id="BEAW_UNBnWoH" text="Mentre il tasto degli indicatori è premuto" />
+		<string id="BEAW_1UUV3LU" text="Sempre" />
+		<string id="BEAW_1Ve58kV" text="Mai" />
+		<string id="BEAW_Rvwjk5H" text="Mostra il testo sopra gli stendardi" />
+		<string id="BEAW_Vo0InAL" text="Mostra il bonus, la formazione e il signore sopra ogni stendardo contornato, e il motivo quando lo stendardo non funziona. [Predefinito: abilitato]" />
+		<string id="BEAW_rj9JCX4" text="Mostra gli stendardi entro" />
+		<string id="BEAW_THA11u6" text="Gli stendardi più lontani dalla telecamera non vengono contornati. Il testo sopra di essi appare gradualmente e raggiunge la dimensione massima a metà di questa distanza. [Predefinito: 100 m]" />
+		<string id="BEAW_TcrmjXj" text="Non funziona: caduto a terra" />
+		<string id="BEAW_iKDQ5ol" text="Non funziona: la formazione ha già uno stendardo" />
+	</strings>
+</base>

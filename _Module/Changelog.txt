@@ -1,0 +1,16 @@
+BEAW v1.5.7.0 :
+
+- AI formations carry the banners of their lords. A formation without a banner raises the banner of the lord who has the most soldiers in it, and one of his own soldiers carries it. Every lord has one banner.
+	Setting "AI formations carry their lords' banners", on by default. Your own formations keep the captains you assign.
+- A banner goes along when its bearer is moved to another formation. Before, its bonus was lost.
+- When a banner bearer falls, the nearest soldier of his formation who is not fighting picks the banner up. If nobody of that formation is left, another formation without a banner takes it.
+	In a melee, a man right next to the banner grabs it, unless too many enemies are there. Riders grab it while riding past.
+	He keeps only a one-handed weapon, like every banner bearer: an archer who carries the banner no longer shoots. Heroes and your own character keep their weapons.
+	Setting "Pick up fallen banners within", 30 m by default.
+	If you pick up a banner whose formation is gone, it works for the formation you stand in.
+- Reinforcements bring a new banner when a formation has lost its own, as long as the lord it belongs to is still fighting. Works for both sides.
+	Setting "Reinforcements bring new banners", on by default.
+- Hold the game's key for showing indicators (Left Alt) to see every banner on the battlefield with its bonus, formation and lord. Green helps your side, red helps the enemy, grey is not working, for example because it lies on the ground.
+	Banners are outlined within 100 m. The text above them fades in and has its full size from 50 m on. Setting "Show banners within".
+	Settings in "Banner outlines and texts".
+- "Logging for debugging" (Technical settings) writes a report about the banners of every battle to Modules\BannerEffectsActuallyWork\logs.

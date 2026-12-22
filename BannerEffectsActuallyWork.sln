@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BannerEffectsActuallyWork", "BannerEffectsActuallyWork.csproj", "{3DA45F46-B2EF-4CAD-AAE1-D9D46DE49EBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3DA45F46-B2EF-4CAD-AAE1-D9D46DE49EBD}.Debug|x64.ActiveCfg = Debug|x64
+		{3DA45F46-B2EF-4CAD-AAE1-D9D46DE49EBD}.Debug|x64.Build.0 = Debug|x64
+		{3DA45F46-B2EF-4CAD-AAE1-D9D46DE49EBD}.Release|x64.ActiveCfg = Release|x64
+		{3DA45F46-B2EF-4CAD-AAE1-D9D46DE49EBD}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58E8EC9A-8626-48A4-9014-1BBA2DA59EA5}
+	EndGlobalSection
+EndGlobal

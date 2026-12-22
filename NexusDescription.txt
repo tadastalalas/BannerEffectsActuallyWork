@@ -1,0 +1,77 @@
+[center][size=4]The [color=#93c47d]banners of lords[/color] finally work in battle - for every side.[/size]
+[size=4]Real flags, carried by real soldiers. When a bearer falls, somebody [color=#93c47d]picks the banner up[/color].[/size]
+[size=3]In the base game most of these banners are never used, and a fallen one usually lies on the ground until the battle ends.[/size]
+
+[color=#93c47d][size=3]Supported game versions: 1.5.7, 1.4.8.[/size][/color]
+
+[img]https://i.ibb.co/WWKdRLZt/Nexus-Description-Logo.jpg[/img][/center]
+
+[color=#ffff00][size=4]Features[/size][/color]
+[color=#ffd966]AI formations carry the banners of their lords.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#93c47d]Every lord has one banner, and one of his own soldiers carries it. It keeps working after the lord has fallen.[/color]
+[color=#ffd966]When a bearer falls, the nearest free soldier of his formation picks the banner up.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#93c47d]In a melee, a soldier right next to the banner grabs it. Riders grab it while riding past.[/color]
+[color=#ffd966]If nobody of that formation is left, another formation without a banner takes it.[/color]
+[color=#93c47d]Who picks a banner up keeps only a one-handed weapon, like every banner bearer. Heroes and your own character keep all their weapons.[/color]
+[color=#ffd966]Reinforcements bring a new banner, as long as the lord it belongs to is still fighting.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#93c47d]A banner goes along when its bearer is moved to another formation.[/color]
+[color=#ffd966]Hold the game's key for showing indicators (Left Alt) to outline every banner near you.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#93c47d]The colour tells whom it helps:[/color] [color=#00D91A]green[/color] your side, [color=#FF0000]red[/color] the enemy, [color=#B3B3B3]grey[/color] nobody, for example because it lies on the ground.
+[color=#ffd966]A text above the banner shows its bonus, its formation and its lord.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
+[color=#93c47d]Your own formations keep the captains you assign. Only a captain who has a banner brings one.[/color]
+[color=#ffd966]Works with or without Mod Configuration Menu.[/color]
+[color=#93c47d]Translations for 12 languages.[/color]
+
+[center][color=#6fa8dc][size=4]Additional languages included (using copilot ai translation)[/size][/color]
+Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe[/center]
+
+[color=#ffff00][size=4]Settings[/size][/color]
+[color=#6fa8dc]Banners in battle[/color]
+[color=#ffd966]AI formations carry their lords' banners[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]Reinforcements bring new banners[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]Pick up fallen banners within[/color] - 0 to 100 m, default [color=#93c47d]30 m[/color] (0: only as in the base game, where it rarely happens)
+[color=#6fa8dc]Banner outlines and texts[/color]
+[color=#ffd966]Outline banners[/color] - While the indicators key is held / Always / Never, default [color=#93c47d]While the indicators key is held[/color]
+[color=#ffd966]Show text above banners[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]Show banners within[/color] - 20 to 1000 m, default [color=#93c47d]100 m[/color] (measured from the camera; the text fades in and has its full size at half this distance)
+[color=#6fa8dc]Technical settings[/color]
+[color=#ffd966]Logging for debugging[/color] - default [color=#e06666]off[/color]
+
+[color=#6fa8dc]With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]BannerEffectsActuallyWork[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign or custom battle is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
+
+[color=#ffff00][size=4]Game versions[/size][/color]
+[color=#93c47d]1.5.7[/color], [color=#93c47d]1.4.8[/color] in the same download. The mod picks the right files for your game by itself.
+
+[color=#ffff00][size=4]Compatibility[/size][/color]
+Can be added/removed [color=#93c47d]anytime[/color].
+Does [color=#93c47d]not add data[/color] to save game files.
+Two small Harmony patches (reinforcements bring banners); everything else uses battle events.
+Works in battles only. It does not change which lord owns which banner.
+Naval battles stay as in the base game.
+Works with Realistic Battle Mod (RBM), Reinforcement System, Raise your Banner and Raise your Torch.
+
+[color=#ffff00][size=4]Requirements[/size][/color]
+[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] - [color=#e06666]required[/color].
+[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] - [color=#6aa84f]optional[/color], for changing the settings in game.
+
+[color=#ffff00][size=4]Installation[/size][/color]
+Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
+Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] (and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], if you use it) must be above it.
+
+[color=#ffff00][size=4]Found a problem?[/size][/color]
+Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]BannerEffectsActuallyWork[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+
+[color=#a4c2f4]General Credits:[/color]
+[url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url] who made extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+[url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/BannerEffectsActuallyWork]https://github.com/tadastalalas/BannerEffectsActuallyWork[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

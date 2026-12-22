@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="繁體中文" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="旗幟效果真正生效" />
+		<string id="BEAW_c1fLyK8" text="技術設定" />
+		<string id="BEAW_4XVoP4X" text="除錯日誌" />
+		<string id="BEAW_gTqxhFh" text="除錯日誌。[預設：停用]" />
+		<string id="BEAW_Uo8ExEH" text="戰鬥中的旗幟" />
+		<string id="BEAW_kMKHJP6" text="AI 編隊攜帶其領主的旗幟" />
+		<string id="BEAW_9N0NubR" text="沒有旗幟的 AI 編隊會升起在該編隊中士兵最多的領主的旗幟，由他自己的一名士兵舉旗。每位領主只有一面旗幟。你自己的編隊仍使用你指派的隊長。[預設：啟用]" />
+		<string id="BEAW_ARzdlZ5" text="援軍帶來新旗幟" />
+		<string id="BEAW_nz0TepX" text="當編隊失去旗幟時，只要其領主仍在戰鬥，援軍中的一名士兵就會帶來該領主的新旗幟。對雙方都有效。[預設：啟用]" />
+		<string id="BEAW_CNI43gT" text="拾取倒下旗幟的距離" />
+		<string id="BEAW_1jKG2FO" text="旗手倒下時，同一編隊中在此距離內最近的士兵會拾起旗幟，除非他正在戰鬥。在混戰中，緊挨著旗幟的士兵和騎馬經過的騎兵也會拾起它。如果該編隊已無人剩下，會由另一個沒有旗幟的編隊接過旗幟。對雙方都有效。0：僅按原版遊戲的規則，很少會發生。[預設：30 m]" />
+		<string id="BEAW_1m0x7FE" text="旗幟輪廓和文字" />
+		<string id="BEAW_YTifAgP" text="顯示旗幟輪廓" />
+		<string id="BEAW_aFdcGqU" text="為戰場上的每面旗幟顯示輪廓。綠色對我方有利，紅色對敵方有利，灰色表示未生效。按鍵為遊戲內建的顯示指示標記鍵（除非你已更改，否則為左 Alt）。[預設：按住按鍵時]" />
+		<string id="BEAW_UNBnWoH" text="按住指示標記鍵時" />
+		<string id="BEAW_1UUV3LU" text="始終" />
+		<string id="BEAW_1Ve58kV" text="從不" />
+		<string id="BEAW_Rvwjk5H" text="在旗幟上方顯示文字" />
+		<string id="BEAW_Vo0InAL" text="在每面有輪廓的旗幟上方顯示加成、編隊和領主，並在旗幟未生效時顯示原因。[預設：啟用]" />
+		<string id="BEAW_rj9JCX4" text="顯示旗幟的距離" />
+		<string id="BEAW_THA11u6" text="距離鏡頭超過此距離的旗幟不顯示輪廓。旗幟上方的文字會逐漸顯現，在此距離的一半處達到完整大小。[預設：100 m]" />
+		<string id="BEAW_TcrmjXj" text="未生效：掉在地上" />
+		<string id="BEAW_iKDQ5ol" text="未生效：該編隊已有旗幟" />
+	</strings>
+</base>

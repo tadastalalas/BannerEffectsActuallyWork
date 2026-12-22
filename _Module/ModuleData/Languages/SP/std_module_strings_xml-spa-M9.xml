@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Español (LA)" />
+	</tags>
+	<strings>
+		<string id="BEAW_V09ZJ6Y" text="Los efectos de los estandartes realmente funcionan" />
+		<string id="BEAW_c1fLyK8" text="Configuraciones técnicas" />
+		<string id="BEAW_4XVoP4X" text="Registro para depuración" />
+		<string id="BEAW_gTqxhFh" text="Registro para depuración. [Predeterminado: deshabilitado]" />
+		<string id="BEAW_Uo8ExEH" text="Estandartes en batalla" />
+		<string id="BEAW_kMKHJP6" text="Las formaciones de la IA llevan los estandartes de sus señores" />
+		<string id="BEAW_9N0NubR" text="Una formación de la IA sin estandarte alza el del señor que tiene más soldados en ella. Lo lleva uno de sus propios soldados. Cada señor tiene un estandarte. Tus propias formaciones conservan los capitanes que asignas. [Predeterminado: habilitado]" />
+		<string id="BEAW_ARzdlZ5" text="Los refuerzos traen nuevos estandartes" />
+		<string id="BEAW_nz0TepX" text="Cuando una formación ha perdido su estandarte, un soldado de los refuerzos trae uno nuevo de su señor, mientras ese señor siga luchando. Vale para ambos bandos. [Predeterminado: habilitado]" />
+		<string id="BEAW_CNI43gT" text="Recoger estandartes caídos a menos de" />
+		<string id="BEAW_1jKG2FO" text="Cuando cae un portaestandarte, el soldado más cercano de la misma formación dentro de esta distancia recoge el estandarte, salvo que esté luchando. En el cuerpo a cuerpo también lo recogen los hombres que están justo al lado y los jinetes que pasan. Si no queda nadie de esa formación, lo recoge otra formación sin estandarte. Vale para ambos bandos. 0: solo como en el juego base, donde rara vez ocurre. [Predeterminado: 30 m]" />
+		<string id="BEAW_1m0x7FE" text="Contornos y textos de los estandartes" />
+		<string id="BEAW_YTifAgP" text="Contornear estandartes" />
+		<string id="BEAW_aFdcGqU" text="Contornea todos los estandartes del campo de batalla. El verde ayuda a tu bando, el rojo ayuda al enemigo, el gris no funciona. La tecla es la del propio juego para mostrar indicadores (Alt izquierdo, salvo que la hayas cambiado). [Predeterminado: mientras se mantiene pulsada la tecla]" />
+		<string id="BEAW_UNBnWoH" text="Mientras se mantiene pulsada la tecla de indicadores" />
+		<string id="BEAW_1UUV3LU" text="Siempre" />
+		<string id="BEAW_1Ve58kV" text="Nunca" />
+		<string id="BEAW_Rvwjk5H" text="Mostrar texto sobre los estandartes" />
+		<string id="BEAW_Vo0InAL" text="Muestra la bonificación, la formación y el señor sobre cada estandarte contorneado, y el motivo cuando el estandarte no funciona. [Predeterminado: habilitado]" />
+		<string id="BEAW_rj9JCX4" text="Mostrar estandartes a menos de" />
+		<string id="BEAW_THA11u6" text="Los estandartes más alejados de la cámara no se contornean. El texto sobre ellos aparece poco a poco y alcanza su tamaño completo a la mitad de esta distancia. [Predeterminado: 100 m]" />
+		<string id="BEAW_TcrmjXj" text="No funciona: caído en el suelo" />
+		<string id="BEAW_iKDQ5ol" text="No funciona: la formación ya tiene un estandarte" />
+	</strings>
+</base>
