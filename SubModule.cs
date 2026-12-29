@@ -12,6 +12,7 @@ public class SubModule : MBSubModuleBase
     protected override void OnSubModuleLoad()
     {
         base.OnSubModuleLoad();
+        McmBridge.Load();
 
         Harmony harmony = new(ModInfo.HarmonyId);
         harmony.PatchAll(typeof(SubModule).Assembly);

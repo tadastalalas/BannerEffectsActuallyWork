@@ -1,3 +1,7 @@
+BEAW v1.5.7.2 :
+
+- Fixed: the game stopped at launch when Mod Configuration Menu was not installed. The mod works without it again, with the settings in ModConfiguration.xml.
+
 BEAW v1.5.7.1 :
 
 - This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.

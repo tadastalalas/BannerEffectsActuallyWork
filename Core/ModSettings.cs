@@ -1,7 +1,5 @@
 using System;
 using System.IO;
-using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
@@ -14,33 +12,31 @@ namespace BannerEffectsActuallyWork.Core;
 // The only place mod code reads settings from. MCM loaded -> MCM. MCM not loaded -> ModConfiguration.xml.
 internal static class ModSettings
 {
-    private const string McmAssemblyName = "MCMv5";
-
     private static ModConfiguration _xml = new();
     private static XmlSerializer? _serializer;
-    private static bool _useMcm;
+    private static McmBridge? _mcm;
 
     // The xml stores a name; it is parsed once per Reload. In MCM mode it holds the default (fallback value).
     private static ShowBannersMode _xmlShowBanners;
 
     #region Banners in battle
-    internal static bool AiFormationsCarryBanners => _useMcm ? McmAiFormationsCarryBanners() : _xml.BannersInBattle.AiFormationsCarryBanners;
+    internal static bool AiFormationsCarryBanners => _mcm != null ? _mcm.AiFormationsCarryBanners() : _xml.BannersInBattle.AiFormationsCarryBanners;
 
-    internal static bool ReinforcementsBringBanners => _useMcm ? McmReinforcementsBringBanners() : _xml.BannersInBattle.ReinforcementsBringBanners;
+    internal static bool ReinforcementsBringBanners => _mcm != null ? _mcm.ReinforcementsBringBanners() : _xml.BannersInBattle.ReinforcementsBringBanners;
 
-    internal static int PickUpDistance => _useMcm ? McmPickUpDistance() : _xml.BannersInBattle.PickUpDistance;
+    internal static int PickUpDistance => _mcm != null ? _mcm.PickUpDistance() : _xml.BannersInBattle.PickUpDistance;
     #endregion
 
     #region Banner outlines and texts
-    internal static ShowBannersMode ShowBanners => _useMcm ? McmShowBanners() : _xmlShowBanners;
+    internal static ShowBannersMode ShowBanners => _mcm != null ? _mcm.ShowBanners() ?? _xmlShowBanners : _xmlShowBanners;
 
-    internal static bool ShowBannerTexts => _useMcm ? McmShowBannerTexts() : _xml.BannerMarkers.ShowBannerTexts;
+    internal static bool ShowBannerTexts => _mcm != null ? _mcm.ShowBannerTexts() : _xml.BannerMarkers.ShowBannerTexts;
 
-    internal static int ShowBannersDistance => _useMcm ? McmShowBannersDistance() : _xml.BannerMarkers.ShowBannersDistance;
+    internal static int ShowBannersDistance => _mcm != null ? _mcm.ShowBannersDistance() : _xml.BannerMarkers.ShowBannersDistance;
     #endregion
 
     #region Technical settings
-    internal static bool LoggingEnabled => _useMcm ? McmLoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
+    internal static bool LoggingEnabled => _mcm != null ? _mcm.LoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
     #endregion
 
     private static XmlSerializer Serializer => _serializer ??= new XmlSerializer(typeof(ModConfiguration));
@@ -48,18 +44,18 @@ internal static class ModSettings
     // Called on every game start (campaign or custom battle).
     internal static void Reload()
     {
-        _useMcm = false;
+        _mcm = null;
         _xml = new ModConfiguration();
 
-        if (IsMcmLoaded())
+        if (McmBridge.Current is { } mcm)
         {
-            if (McmHasSettings())
-                _useMcm = true;
+            if (mcm.HasSettings())
+                _mcm = mcm;
             else
                 BeawLog.Warn("MCM is loaded but returned no settings for this mod. Using " + ModInfo.ConfigurationFileName + " instead.");
         }
 
-        if (!_useMcm)
+        if (_mcm == null)
             _xml = LoadFromFile();
 
         ParseShowBanners();
@@ -75,43 +71,7 @@ internal static class ModSettings
         ShowBannersOption.TryParse(ModConfiguration.ShowBannersDefault, out _xmlShowBanners);
     }
 
-    private static bool IsMcmLoaded()
-    {
-        Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-        for (int i = 0; i < assemblies.Length; i++)
-        {
-            if (assemblies[i].GetName().Name == McmAssemblyName) return true;
-        }
-
-        return false;
-    }
-
-    // Every method that touches MCMSettings must be NoInlining and may only be called when MCM is loaded.
-    // Otherwise the game tries to load MCM's classes and crashes when MCM is not installed.
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHasSettings() => MCMSettings.Instance != null;
-
     #region MCM reads
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmAiFormationsCarryBanners() => MCMSettings.Instance?.AiFormationsCarryBanners ?? ModConfiguration.AiFormationsCarryBannersDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmReinforcementsBringBanners() => MCMSettings.Instance?.ReinforcementsBringBanners ?? ModConfiguration.ReinforcementsBringBannersDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmPickUpDistance() => MCMSettings.Instance?.PickUpDistance ?? ModConfiguration.PickUpDistanceDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static ShowBannersMode McmShowBanners() => MCMSettings.Instance?.ShowBanners?.SelectedValue?.Mode ?? _xmlShowBanners;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowBannerTexts() => MCMSettings.Instance?.ShowBannerTexts ?? ModConfiguration.ShowBannerTextsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmShowBannersDistance() => MCMSettings.Instance?.ShowBannersDistance ?? ModConfiguration.ShowBannersDistanceDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoggingEnabled() => MCMSettings.Instance?.LoggingEnabled ?? ModConfiguration.LoggingEnabledDefault;
     #endregion
 
     private static ModConfiguration LoadFromFile()

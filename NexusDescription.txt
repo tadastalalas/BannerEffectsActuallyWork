@@ -26,7 +26,8 @@
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only a mod that also [color=#e06666]changes who carries banners in battle[/color] can get in its way. Several battle mods are checked, see "Compatibility". If you see something strange with another mod, tell me.
 [color=#6fa8dc]   Does it change my own formations? [/color][color=#93c47d]Only a little.[/color] They keep the captains you assign, and only a captain who has a banner brings one. Fallen banners are picked up on your side, too.
 
-[color=#ffff00][size=4]What's new in v1.5.7.1 (since v1.5.7.0)[/size][/color]
+[color=#ffff00][size=4]What's new in v1.5.7.2 (since v1.5.7.0)[/size][/color]
+[color=#93c47d]   Fixed: the game stopped at launch when Mod Configuration Menu was not installed. It is optional again.[/color]
 [color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
