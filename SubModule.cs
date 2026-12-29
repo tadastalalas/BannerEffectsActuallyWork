@@ -14,8 +14,6 @@ public class SubModule : MBSubModuleBase
         base.OnSubModuleLoad();
 
         Harmony harmony = new(ModInfo.HarmonyId);
-        // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack, which under the
-        // module loader can be the loader's assembly, so no patch would be applied.
         harmony.PatchAll(typeof(SubModule).Assembly);
     }
 
